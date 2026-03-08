@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Insider Web Test Suite" verbose="1">
+    <parameter name="browser" value="chrome"/>
+    <test name="Insider Jobs Tests">
+        <classes>
+            <class name="com.insider.tests.InsiderJobsTest"/>
+        </classes>
+    </test>
+</suite>
